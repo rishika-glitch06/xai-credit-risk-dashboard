@@ -32,7 +32,7 @@ The project demonstrates how machine learning predictions can be made more trans
 - SHAP
 - Streamlit
 
----
+--
 
 ## Results
 
