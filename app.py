@@ -1,5 +1,6 @@
 import streamlit as st
 import joblib
+import pandas as pd
 
 st.set_page_config(page_title="German Credit Risk Explainability")
 
@@ -8,17 +9,6 @@ st.title("German Credit Risk Explainability Dashboard")
 model = joblib.load("models/xgb_model.pkl")
 
 st.success("Model Loaded Successfully")
-
-st.write("Paper 1 Project - Explainable Credit Risk Prediction")
-import streamlit as st
-import joblib
-import pandas as pd
-
-st.set_page_config(page_title="German Credit Risk Explainability")
-
-st.title("German Credit Risk Explainability Dashboard")
-
-model = joblib.load("models/xgb_model.pkl")
 
 st.header("Customer Details")
 
@@ -51,3 +41,7 @@ if st.button("Predict Risk"):
     st.write("Job:", job)
     st.write("Credit Amount:", credit_amount)
     st.write("Duration:", duration)
+    user_type = st.selectbox(
+    "Select User Type",
+    ["Beginner", "Bank Officer", "Data Scientist"]
+)
